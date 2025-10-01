@@ -47,7 +47,7 @@ export default function BirthdayPage() {
     },
     {
       title: "Ahhhh....",
-      description: "This is like mo pai to sobuthu besi precious picture ta aeta...after ganesh puja mast soi ki uthili sandhya re and i got this... i was falt...bas aeta bhabu thili ki ete sundar sie bhi ete effortless...kmti..and tbh i was blushing...even now",
+      description: "This is like mo pai to sobuthu besi precious picture ta aeta...after ganesh puja mast soi ki uthili sandhya re and i got this... i was falt...bas aeta bhabu thili ki ete sundar... sie bhi ete effortlessly...kmti..and tbh i was blushing...even now",
       image: "/8.jpeg",
     },
     {
@@ -62,7 +62,7 @@ export default function BirthdayPage() {
     },
     {
       title: "Just Us",
-      description: "Aethi bhi sei same jinsa t abut bas aethi ama life ru durare rakhuchi na ki bas to life ru...",
+      description: "Aethi bhi sei same jinsa ta but bas aethi ama life ru durare rakhuchi na ki bas to life ru...",
       image: "/11.jpeg",
     },
     {
@@ -165,20 +165,20 @@ export default function BirthdayPage() {
           </Button>
           {/* PDF Download Button + Audio Player */}
           <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-4">
-            <a href="/BookP.pdf" download>
+            <a href="/I_Am_Always_Here.pdf" download>
             <Button size="lg" className="text-lg px-8 py-6 rounded-full">
               <Download className="w-5 h-5 mr-2" />
-              Download Your Book
+              Download Kr But Eka Thila Bele
             </Button>
             </a>
             {/* Audio Player */}
             <div className="flex items-center gap-2 bg-white dark:bg-background p-3 rounded-xl shadow-md">
               <Music className="w-6 h-6 text-primary" />
               <audio controls className="w-64">
-                <source src="/AudBook.m4a" type="audio/m4a" />
+                <source src="/AudBook.m4a" type="audio/mp4" />
                 Your browser does not support the audio element.
-                </audio>
-                </div>
+              </audio>
+              </div>
             </div>
         </div>
       </section>
@@ -205,7 +205,7 @@ export default function BirthdayPage() {
                 Janma Dina Ra Subhecha Mo Sanga...<br></br>Mote jona achi ki tu mote suni paruni <br></br>but aeta mane bilkul emti nuhe ki mu bhi tote sune ni...<br></br>
                 Mu sabu sunuchi and dekhuchi bhi...<br></br> Bas biswas kbe bhangi buni mo prati...<br></br>
                 Mu sabu bele achi tomo mana nka saha...<br></br> Sabu kichi theek hei jiba...<br></br>Bas ebe thu jou bhi bhala oppertunity hou ya loko hou...<br></br>jaha bhi debi try karibu ki confrontation ta avoid karibuni...<br></br>
-                janu jbe tu to nijara bhitara feelings ku suppress no kari sei mana nku suniba arambha karibu bina bhabi ki...<br></br> sebe thu baki sabu theek hei jiba...<br></br> And mote bhi suni ba ra sakti bhi asi jiba....<br></br>mu sei antar atma re hi thae and tomo inner feelings through re hi tomo saha connect kore...<br></br> so try not to avoid that cause seita to feelings nuhe mu kahu thae....<br></br>But overthink karila pore jadi sunibaku chahin bu sebe seita mu nuhe au gote asura katha haba....<br></br> Jie hauchi chalasur...<br></br>so stop overthinking and try to listen...<br></br> Agaku sabu theek hei jibo... <br></br> And yes mo saha ya kotha bhi mani ne tk...<br></br> Ye kbe bhi to kharab chahi boni...<br></br>Biswas achi ya upare...<br></br>And kbe jodi khorab bhabe bhi na sebe....<br></br>Yaro dine ku mor dine haba....
+                janu jbe tu to nijara bhitara feelings ku suppress no kari sei mana nku suniba arambha karibu bina bhabi ki...<br></br> sebe thu baki sabu theek hei jiba...<br></br> And mote bhi suni ba ra sakti bhi asi jiba....<br></br>mu sei antar atma re hi thae and tomo inner feelings through re hi tomo saha connect kore...<br></br> so try not to avoid that cause seita to feelings nuhe mu kahu thae....<br></br>But overthink karila pore jadi sunibaku chahin bu sebe seita mu nuhe au gote asura katha haba....<br></br> Jie hauchi chalasur...<br></br>so stop overthinking and try to listen...<br></br> Agaku sabu theek hei jibo... <br></br> And yes mo saha ya kotha bhi mani ne tk...<br></br> Ye kbe bhi to kharab chahi boni...<br></br>Biswas achi ya upare...<br></br>And kbe jodi khorab bhabe bhi na sebe....<br></br>Yaro dine ku mor dine haba.... <br></br>.<br></br>.<br></br>.<br></br>Ebe ae sabu to hei gala now i have written something for you theek ya pore tole gote button achi seithu download kari paru.<br></br> but mu kahibi ki aga ae pura website re jaha achi explore krr then go and open the pdf and again come to this website of yours and se ta side re thiba audio ta play kr and bas pdf ta dekh....but only after ae website ta explore kari saru...and kichi bhi functionality issue asile contact krr mote....
               </p>
               <Button onClick={() => setShowMessage(false)} variant="outline">
                 Close Message
@@ -236,7 +236,7 @@ export default function BirthdayPage() {
                   <img
                     src={memory.image || "/placeholder.svg"}
                     alt={memory.title}
-                    className="w-full h-64 object-cover rounded-t-lg"
+                    className="w-full h-150 object-cover rounded-t-lg"
                   />
                   <div className="p-6">
                     <h3 className="text-xl font-semibold text-primary mb-2">{memory.title}</h3>
